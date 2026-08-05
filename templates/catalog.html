@@ -77,3 +77,55 @@ HARD
 </table>
 
 {% endblock %}
+
+
+
+<tr>
+    <th>#</th>
+    <th>Name</th>
+    <th>Park</th>
+    <th>Distance</th>
+    <th>Elevation</th>
+    <th>Status</th>
+</tr>
+
+{% for trail in trails %}
+<tr>
+
+<td>{{ forloop.counter }}</td>
+
+<td>{{ trail.name }}</td>
+
+<td>
+{% if trail.park %}
+    {{ trail.park.name }}
+{% else %}
+    No Park
+{% endif %}
+</td>
+
+<td>{{ trail.distance_km|floatformat:1 }} km</td>
+
+<td>{{ trail.elevation_gain }}</td>
+
+<td>
+
+{% if not trail.is_open %}
+
+CLOSED
+
+{% elif trail.difficulty == "Hard" %}
+
+HARD
+
+{% else %}
+
+{{ trail.difficulty }}
+
+{% endif %}
+
+</td>
+
+</tr>
+
+{% endfor %}

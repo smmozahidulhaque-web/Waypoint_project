@@ -1,6 +1,14 @@
 from django.db import models
 
 
+class Park(models.Model):
+    name = models.CharField(max_length=100)
+    region = models.CharField(max_length=100)
+
+    def __str__(self):
+        return self.name
+
+
 class Trail(models.Model):
 
     EASY = "Easy"
@@ -29,8 +37,14 @@ class Trail(models.Model):
 
     is_open = models.BooleanField(default=True)
 
-    added = models.DateTimeField(
-        auto_now_add=True
+    added = models.DateTimeField(auto_now_add=True)
+
+    park = models.ForeignKey(
+        Park,
+        on_delete=models.PROTECT,
+        null=True,
+        blank=True,
+        related_name="trails"
     )
 
     def __str__(self):
