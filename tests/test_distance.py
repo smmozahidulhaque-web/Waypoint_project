@@ -1,6 +1,6 @@
 import unittest
 
-from models.distance import Distance
+from waypoint_core.distance import Distance
 
 
 class TestDistance(unittest.TestCase):

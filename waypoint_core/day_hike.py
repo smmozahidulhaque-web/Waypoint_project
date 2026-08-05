@@ -1,5 +1,5 @@
-from models.trail import Trail
-from models.mixins import ElevationMixin, RatingMixin
+from waypoint_core.trail import Trail
+from waypoint_core.mixins import ElevationMixin, RatingMixin
 
 
 

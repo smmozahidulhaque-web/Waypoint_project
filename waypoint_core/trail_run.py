@@ -1,4 +1,4 @@
-from models.trail import Trail
+from waypoint_core.trail import Trail
 
 
 

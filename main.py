@@ -1,8 +1,8 @@
-from models.distance import Distance
-from models.day_hike import DayHike
-from models.backpacking import BackpackingRoute
-from models.trail_run import TrailRun
-from models.guided_hike import GuidedDayHike
+from waypoint_core.distance import Distance
+from waypoint_core.day_hike import DayHike
+from waypoint_core.backpacking import BackpackingRoute
+from waypoint_core.trail_run import TrailRun
+from waypoint_core.guided_hike import GuidedDayHike
 
 
 

@@ -1,4 +1,4 @@
-from models.day_hike import DayHike
+from waypoint_core.day_hike import DayHike
 
 
 
