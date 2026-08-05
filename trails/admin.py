@@ -1,0 +1,18 @@
+from django.contrib import admin
+from .models import Trail
+
+
+@admin.register(Trail)
+class TrailAdmin(admin.ModelAdmin):
+
+    list_display = (
+        "name",
+        "distance_km",
+        "difficulty",
+        "is_open",
+    )
+
+    search_fields = (
+        "name",
+        "difficulty",
+    )
