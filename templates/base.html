@@ -1,0 +1,30 @@
+{% load static %}
+
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+    <title>Waypoint</title>
+
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+
+</head>
+
+<body>
+
+    {% include "partials/navbar.html" %}
+
+    <hr>
+
+    {% block content %}
+    {% endblock %}
+
+    <hr>
+
+    {% include "partials/footer.html" %}
+
+</body>
+
+</html>
