@@ -44,4 +44,10 @@ urlpatterns = [
 
     ),
 
+    path(
+        "catalog/",
+        views.catalog,
+        name="catalog"
+),
+
 ]
